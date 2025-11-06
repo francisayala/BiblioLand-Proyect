@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="506px" preserveAspectRatio="none" style="width:1081px;height:506px;background:#FFFFFF;" version="1.1" viewBox="0 0 1081 506" width="1081px" zoomAndPan="magnify"><defs/><g><!--MD5=[84e3a5e42879fb3231104d3c8e592439]
+class Book--><g id="elem_Book"><rect codeLine="7" fill="#F1F1F1" height="123.7813" id="Book" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="124" x="26.5" y="175"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="36" x="70.5" y="192.9951">Book</text><line style="stroke:#181818;stroke-width:0.5;" x1="27.5" x2="149.5" y1="201.2969" y2="201.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="43" x="32.5" y="218.292">-id: int</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="57" x="32.5" y="234.5889">-title: str</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="77" x="32.5" y="250.8857">-author: str</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="102" x="32.5" y="267.1826">-available: bool</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="112" x="32.5" y="283.4795">-borrower_id: int</text><line style="stroke:#181818;stroke-width:0.5;" x1="27.5" x2="149.5" y1="290.7813" y2="290.7813"/></g><!--MD5=[3fd616f346a44cd59a91eb10b19e157c]
+class User--><g id="elem_User"><rect codeLine="15" fill="#F1F1F1" height="74.8906" id="User" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="83" x="186" y="199.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="32" x="211.5" y="217.4951">User</text><line style="stroke:#181818;stroke-width:0.5;" x1="187" x2="268" y1="225.7969" y2="225.7969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="43" x="192" y="242.792">-id: int</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="71" x="192" y="259.0889">-name: str</text><line style="stroke:#181818;stroke-width:0.5;" x1="187" x2="268" y1="266.3906" y2="266.3906"/></g><!--MD5=[8c90e17f845694663a18abdfbeae235d]
+class Loan--><g id="elem_Loan"><rect codeLine="20" fill="#F1F1F1" height="123.7813" id="Loan" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="167" x="7" y="376"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="33" x="74" y="393.9951">Loan</text><line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="173" y1="402.2969" y2="402.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="43" x="13" y="419.292">-id: int</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="85" x="13" y="435.5889">-book_id: int</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="81" x="13" y="451.8857">-user_id: int</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="144" x="13" y="468.1826">-started_at: datetime</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="155" x="13" y="484.4795">-returned_at: datetime</text><line style="stroke:#181818;stroke-width:0.5;" x1="8" x2="173" y1="491.7813" y2="491.7813"/></g><!--MD5=[c7f4407d48a8221a80ad6f5e4e57a456]
+class LibraryFacade--><g id="elem_LibraryFacade"><rect codeLine="29" fill="#F1F1F1" height="91.1875" id="LibraryFacade" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="327" x="159" y="7"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="94" x="275.5" y="24.9951">LibraryFacade</text><line style="stroke:#181818;stroke-width:0.5;" x1="160" x2="485" y1="33.2969" y2="33.2969"/><line style="stroke:#181818;stroke-width:0.5;" x1="160" x2="485" y1="41.2969" y2="41.2969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="248" x="165" y="58.292">+add_book(title: str, author: str): int</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="315" x="165" y="74.5889">+borrow_book(book_id: int, user_id: int): bool</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="309" x="165" y="90.8857">+return_book(book_id: int, user_id: int): bool</text></g><!--MD5=[bc5b29fb3d887e13be4d600333f8a461]
+class Notifier--><g id="elem_Notifier"><rect codeLine="35" fill="#F1F1F1" height="58.5938" id="Notifier" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="281" x="525" y="408.5"/><text fill="#000000" font-family="sans-serif" font-size="14" font-style="italic" lengthAdjust="spacing" textLength="48" x="641.5" y="426.4951">Notifier</text><line style="stroke:#181818;stroke-width:0.5;" x1="526" x2="805" y1="434.7969" y2="434.7969"/><line style="stroke:#181818;stroke-width:0.5;" x1="526" x2="805" y1="442.7969" y2="442.7969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="269" x="531" y="459.792">+update(event: str, payload: dict): void</text></g><!--MD5=[1a771fca33d7136c45a2b8e127540c32]
+class EmailNotifier--><g id="elem_EmailNotifier"><rect codeLine="39" fill="#F1F1F1" height="58.5938" id="EmailNotifier" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="281" x="209" y="408.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="84" x="307.5" y="426.4951">EmailNotifier</text><line style="stroke:#181818;stroke-width:0.5;" x1="210" x2="489" y1="434.7969" y2="434.7969"/><line style="stroke:#181818;stroke-width:0.5;" x1="210" x2="489" y1="442.7969" y2="442.7969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="269" x="215" y="459.792">+update(event: str, payload: dict): void</text></g><!--MD5=[151527307cd3d27303da6a96c20696fb]
+class DomainEvents--><g id="elem_DomainEvents"><rect codeLine="43" fill="#F1F1F1" height="74.8906" id="DomainEvents" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="296" x="375.5" y="199.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="100" x="473.5" y="217.4951">DomainEvents</text><line style="stroke:#181818;stroke-width:0.5;" x1="376.5" x2="670.5" y1="225.7969" y2="225.7969"/><line style="stroke:#181818;stroke-width:0.5;" x1="376.5" x2="670.5" y1="233.7969" y2="233.7969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="270" x="381.5" y="250.792">+publish(event: str, payload: dict): void</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="284" x="381.5" y="267.0889">+subscribe(event: str, obs: Notifier): void</text></g><!--MD5=[a40ba68132e43a00e1a9aaf63578ea2d]
+class LoanFactory--><g id="elem_LoanFactory"><rect codeLine="48" fill="#F1F1F1" height="58.5938" id="LoanFactory" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="368" x="706.5" y="207.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="83" x="849" y="225.4951">LoanFactory</text><line style="stroke:#181818;stroke-width:0.5;" x1="707.5" x2="1073.5" y1="233.7969" y2="233.7969"/><line style="stroke:#181818;stroke-width:0.5;" x1="707.5" x2="1073.5" y1="241.7969" y2="241.7969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="356" x="712.5" y="258.792">+create(kind: str, book_id: int, user_id: int): LoanOp</text></g><!--MD5=[8070220647df2a176809097e026df3ab]
+class LoanOp--><g id="elem_LoanOp"><rect codeLine="52" fill="#F1F1F1" height="91.1875" id="LoanOp" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="97" x="842" y="392.5"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="53" x="864" y="410.4951">LoanOp</text><line style="stroke:#181818;stroke-width:0.5;" x1="843" x2="938" y1="418.7969" y2="418.7969"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="61" x="848" y="435.792">-kind: str</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="85" x="848" y="452.0889">-book_id: int</text><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacing" textLength="81" x="848" y="468.3857">-user_id: int</text><line style="stroke:#181818;stroke-width:0.5;" x1="843" x2="938" y1="475.6875" y2="475.6875"/></g><!--MD5=[2d47a239965227fc6ee0e5d2335046da]
+link EmailNotifier to Notifier--><g id="link_EmailNotifier_Notifier"><path codeLine="59" d="M490.22,438 C494.99,438 499.76,438 504.54,438 " fill="none" id="EmailNotifier-to-Notifier" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="504.8,431,524.8,438,504.8,445,504.8,431" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[ab130b84539e09523b4b2f2d521c4057]
+link Book to Loan--><g id="link_Book_Loan"><path codeLine="62" d="M89.11,299.06 C89.36,323.39 89.64,351.36 89.88,375.71 " fill="none" id="Book-Loan" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="31" x="91.5" y="342.0669">book</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8" x="80.7392" y="318.7542">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23" x="65.4786" y="364.7278">0..*</text></g><!--MD5=[92ad31997093e79b44e9a982344cef80]
+link User to Loan--><g id="link_User_Loan"><path codeLine="63" d="M202.05,274.96 C182.55,303.29 155.22,342.98 132.5,376 " fill="none" id="User-Loan" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="28" x="164.5" y="342.0669">user</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="8" x="189.1723" y="294.5763">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23" x="113.0266" y="365.0513">0..*</text></g><!--MD5=[dc14e96b41e9eb4793e0ed21de950257]
+link LibraryFacade to Book--><g id="link_LibraryFacade_Book"><path codeLine="66" d="M265.26,98.14 C231.97,124.1 189.87,156.94 155.1,184.06 " fill="none" id="LibraryFacade-to-Book" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="150.9,187.33,160.4581,184.9548,154.8445,184.2573,155.5419,178.6436,150.9,187.33" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[5103e2099295ea0129569a93988e8b5f]
+link LibraryFacade to User--><g id="link_LibraryFacade_User"><path codeLine="67" d="M299.26,98.14 C283.88,127.69 263.86,166.16 248.87,194.94 " fill="none" id="LibraryFacade-to-User" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="246.51,199.48,254.2235,193.3561,248.8258,195.0486,247.1333,189.6509,246.51,199.48" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[9702c72fdb69fce71d84ad325903d21f]
+link LibraryFacade to Loan--><g id="link_LibraryFacade_Loan"><path codeLine="68" d="M326.09,98.27 C328.09,150.38 324.53,237.18 286.5,299 C279.29,310.72 227.22,347.16 178.56,379.66 " fill="none" id="LibraryFacade-to-Loan" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="174.16,382.59,183.8673,380.9259,178.3203,379.8165,179.4297,374.2695,174.16,382.59" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[29faf84c0b0a3e1c1abd0a7df2fe6849]
+link LibraryFacade to DomainEvents--><g id="link_LibraryFacade_DomainEvents"><path codeLine="69" d="M371.67,98.14 C404.62,128.06 447.62,167.11 479.45,196 " fill="none" id="LibraryFacade-to-DomainEvents" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="483.27,199.48,479.2926,190.47,479.5671,196.1202,473.9169,196.3947,483.27,199.48" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="110" x="424.5" y="141.0669">publish/subscribe</text></g><!--MD5=[ecf91ad95a6ef13b89445c0252d81d28]
+link LibraryFacade to LoanFactory--><g id="link_LibraryFacade_LoanFactory"><path codeLine="70" d="M461.09,98.03 C565.3,131.51 705.28,176.49 796.66,205.85 " fill="none" id="LibraryFacade-to-LoanFactory" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="801.52,207.41,794.1872,200.835,796.7625,205.8717,791.7259,208.447,801.52,207.41" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="41" x="607.5" y="141.0669">create</text></g><!--MD5=[0efe4739d30005a0c327e512214fe085]
+reverse link DomainEvents to Notifier--><g id="link_DomainEvents_Notifier"><path codeLine="72" d="M557.63,285.83 C584.89,324.03 622.18,376.3 645.02,408.29 " fill="none" id="DomainEvents-backto-Notifier" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="549.88,274.96,550.1107,282.1674,556.8524,284.7266,556.6217,277.5192,549.88,274.96" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="73" x="600.5" y="342.0669">subscribers</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="23" x="615.0244" y="397.2762">0..*</text></g><!--MD5=[d46be8b22f14339c56510b78cae64959]
+link LoanFactory to LoanOp--><g id="link_LoanFactory_LoanOp"><path codeLine="73" d="M890.5,266.51 C890.5,297.98 890.5,349.23 890.5,387.33 " fill="none" id="LoanFactory-to-LoanOp" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="890.5,392.38,894.5,383.38,890.5,387.38,886.5,383.38,890.5,392.38" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacing" textLength="48" x="891.5" y="342.0669">creates</text></g><!--MD5=[0636d71ec6a83e9d882d2fc3aee81a31]
+@startuml
+' Estilo opcional
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+hide circle
+
+' Entidades de dominio
+class Book {
+  -id: int
+  -title: str
+  -author: str
+  -available: bool
+  -borrower_id: int
+}
+
+class User {
+  -id: int
+  -name: str
+}
+
+class Loan {
+  -id: int
+  -book_id: int
+  -user_id: int
+  -started_at: datetime
+  -returned_at: datetime
+}
+
+' Capa de aplicación
+class LibraryFacade {
+  +add_book(title: str, author: str): int
+  +borrow_book(book_id: int, user_id: int): bool
+  +return_book(book_id: int, user_id: int): bool
+}
+
+interface Notifier {
+  +update(event: str, payload: dict): void
+}
+
+class EmailNotifier {
+  +update(event: str, payload: dict): void
+}
+
+class DomainEvents {
+  +publish(event: str, payload: dict): void
+  +subscribe(event: str, obs: Notifier): void
+}
+
+class LoanFactory {
+  +create(kind: str, book_id: int, user_id: int): LoanOp
+}
+
+class LoanOp {
+  -kind: str
+  -book_id: int
+  -user_id: int
+}
+
+' Herencia / implementación
+EmailNotifier -|> Notifier
+
+' Asociaciones con multiplicidades
+Book "1" - - "0..*" Loan : book
+User "1" - - "0..*" Loan : user
+
+' Relaciones de uso (dependencias)
+LibraryFacade ..> Book
+LibraryFacade ..> User
+LibraryFacade ..> Loan
+LibraryFacade ..> DomainEvents : publish/subscribe
+LibraryFacade ..> LoanFactory : create
+
+DomainEvents o- - "0..*" Notifier : subscribers
+LoanFactory ..> LoanOp : creates
+@enduml
+
+@startuml
+skinparam classAttributeIconSize 0
+skinparam packageStyle rectangle
+hide circle
+
+class Book {
+  -id: int
+  -title: str
+  -author: str
+  -available: bool
+  -borrower_id: int
+}
+
+class User {
+  -id: int
+  -name: str
+}
+
+class Loan {
+  -id: int
+  -book_id: int
+  -user_id: int
+  -started_at: datetime
+  -returned_at: datetime
+}
+
+class LibraryFacade {
+  +add_book(title: str, author: str): int
+  +borrow_book(book_id: int, user_id: int): bool
+  +return_book(book_id: int, user_id: int): bool
+}
+
+interface Notifier {
+  +update(event: str, payload: dict): void
+}
+
+class EmailNotifier {
+  +update(event: str, payload: dict): void
+}
+
+class DomainEvents {
+  +publish(event: str, payload: dict): void
+  +subscribe(event: str, obs: Notifier): void
+}
+
+class LoanFactory {
+  +create(kind: str, book_id: int, user_id: int): LoanOp
+}
+
+class LoanOp {
+  -kind: str
+  -book_id: int
+  -user_id: int
+}
+
+EmailNotifier -|> Notifier
+
+Book "1" - - "0..*" Loan : book
+User "1" - - "0..*" Loan : user
+
+LibraryFacade ..> Book
+LibraryFacade ..> User
+LibraryFacade ..> Loan
+LibraryFacade ..> DomainEvents : publish/subscribe
+LibraryFacade ..> LoanFactory : create
+
+DomainEvents o- - "0..*" Notifier : subscribers
+LoanFactory ..> LoanOp : creates
+@enduml
+
+PlantUML version 1.2022.7(Mon Aug 22 17:01:30 UTC 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: null
+--></g></svg>

@@ -1,0 +1,9 @@
+
+#para correr la app web
+python -m flask --app app:create_app run --debug
+
+#para eliminar todos los datos de la DB desde powershell
+Remove-Item instance\biblio.db -ErrorAction SilentlyContinue
+
+#para ver las conec de los datos en la app web 
+python -m flask --app app:create_app routes

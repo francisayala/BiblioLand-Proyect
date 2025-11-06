@@ -1,0 +1,119 @@
+{% extends 'base.html' %} {% block title %}Usuarios · BiblioLand{% endblock %}
+{% block content %}
+<h2>Gestión de Usuarios</h2>
+
+<!-- Formulario para agregar usuario (solo visible para admin) -->
+{% if current_user.has_role('admin') %}
+<form
+  method="post"
+  action="{{ url_for('users.add_user') }}"
+  style="
+    margin-bottom: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  "
+>
+  <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+  <h3>Agregar Nuevo Usuario</h3>
+  <input
+    name="name"
+    placeholder="Nombre completo"
+    required
+    style="padding: 8px; margin-right: 10px; width: 300px"
+  />
+  <button
+    type="submit"
+    style="
+      padding: 8px 15px;
+      background: #28a745;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    "
+  >
+    Registrar Usuario
+  </button>
+</form>
+{% else %}
+<div
+  style="
+    padding: 15px;
+    background: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: 5px;
+    margin-bottom: 20px;
+  "
+>
+  <strong>Nota:</strong> Solo administradores pueden crear usuarios.
+</div>
+{% endif %}
+
+<!-- Listado de usuarios -->
+<table
+  border="1"
+  cellpadding="10"
+  cellspacing="0"
+  style="width: 100%; border-collapse: collapse"
+>
+  <thead>
+    <tr style="background: #f0f0f0">
+      <th>ID</th>
+      <th>Nombre</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for u in users %}
+    <tr>
+      <td>{{ u.id }}</td>
+      <td>{{ u.name }}</td>
+      <td>
+        {% if current_user.has_role('admin') %}
+        <!-- Solo admin puede eliminar -->
+        <form
+          method="post"
+          action="{{ url_for('users.delete_user', user_id=u.id) }}"
+          style="display: inline"
+          onsubmit="return confirm('¿Está seguro de eliminar a {{ u.name }}?');"
+        >
+          <input type="hidden" name="csrf_token" value="{{ csrf_token() }}" />
+          <button
+            type="submit"
+            style="
+              padding: 5px 10px;
+              background: #dc3545;
+              color: white;
+              border: none;
+              border-radius: 3px;
+              cursor: pointer;
+            "
+          >
+            Eliminar
+          </button>
+        </form>
+        {% else %}
+        <span style="color: #999">Sin permisos</span>
+        {% endif %}
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<!-- Información adicional para librarians -->
+{% if current_user.has_role('librarian') %}
+<div
+  style="
+    margin-top: 20px;
+    padding: 15px;
+    background: #d1ecf1;
+    border: 1px solid #0c5460;
+    border-radius: 5px;
+  "
+>
+  <strong>Permisos de Bibliotecario:</strong> Puedes gestionar libros y
+  préstamos, pero solo administradores pueden crear/eliminar usuarios.
+</div>
+{% endif %} {% endblock %}
